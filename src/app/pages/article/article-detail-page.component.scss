@@ -1,0 +1,158 @@
+@import '../../../styles/generated/variables';
+
+.detail-page {
+  padding: $responsive-spacing-lg;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-top {
+  margin-bottom: $responsive-spacing-lg;
+}
+
+.back-btn {
+  background: transparent;
+  border: 0;
+  padding: 6px;
+  cursor: pointer;
+  color: $mapped-colors-text-headings;
+}
+
+.back-icon {
+  font-size: 20px;
+}
+
+.back-icon i {
+  font-size: 20px;
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: $responsive-spacing-lg;
+  align-items: start;
+}
+
+.detail-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: $alias-border-radius-md;
+  background-size: cover;
+  background-position: center;
+  background-color: $mapped-colors-surface-selected;
+}
+
+.seller-block {
+  margin-top: $responsive-spacing-md;
+}
+
+.seller-label {
+  font-weight:  700;
+  color: $mapped-colors-text-label;
+  margin-bottom: $responsive-spacing-sm;
+}
+
+.seller-card {
+  display: flex;
+  align-items: center;
+  gap: $responsive-spacing-md;
+}
+
+.seller-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: $mapped-colors-surface-selected;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  color: $mapped-colors-text-action;
+}
+
+.seller-avatar i {
+  font-size: 30px;
+}
+
+.seller-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.seller-name {
+  font-weight: 700;
+  color: $mapped-colors-text-body;
+}
+
+.seller-review {
+  font-size: 12px;
+  color: $mapped-colors-text-body;
+}
+
+.contact-btn {
+  margin-top: 6px;
+  width: fit-content;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: $alias-border-radius-round;
+  background: $mapped-colors-surface-action;
+  color: $alias-colors-neutral-white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.detail-right {
+  padding-top: 4px;
+}
+
+.detail-title {
+  margin: 0;
+  font-size: 20pt;
+  font-weight: 700;
+  line-height: 1.15;
+  color: $mapped-colors-text-headings;
+}
+
+.detail-time {
+  font-size: 12pt;
+  color: $mapped-colors-text-label;
+  font-weight: 400;
+}
+
+.detail-meta {
+  font-size: 10pt;
+  font-weight: 700;
+  color: $mapped-colors-text-body;
+}
+
+.detail-description {
+  margin-top: $responsive-spacing-md;
+  color: $mapped-colors-text-body;
+  font-weight: 400;
+}
+
+.primary-btn {
+  margin-top: $responsive-spacing-lg;
+  width: fit-content;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: $alias-border-radius-round;
+  background: $mapped-colors-surface-action;
+  color: $alias-colors-neutral-white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.detail-not-found {
+  padding: $responsive-spacing-lg;
+  color: $mapped-colors-text-label;
+}
+
+@media (max-width: 980px) {
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+}
+

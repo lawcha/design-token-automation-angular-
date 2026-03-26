@@ -1,0 +1,96 @@
+@import '../styles/generated/variables.scss';
+
+:host {
+	display: block;
+}
+
+/* Hide the Angular starter placeholder content */
+main.main {
+	display: none;
+}
+
+.app-shell {
+	min-height: 100vh;
+	display: flex;
+	background: $mapped-colors-surface-page;
+	font-family: 'Arial';
+}
+
+.rail {
+	background: transparent;
+	padding: $responsive-spacing-lg $responsive-spacing-md;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: $responsive-spacing-lg;
+}
+
+.rail-top {
+	display: flex;
+	flex-direction: column;
+	gap: $responsive-spacing-lg;
+}
+
+.rail-icon {
+	width: 44px;
+	height: 44px;
+	border: 0;
+	background: transparent;
+	border-radius: $alias-border-radius-sm;
+	color: $mapped-colors-text-body;
+	font-size: 22px;
+	cursor: pointer;
+}
+
+.rail-icon i {
+	font-size: 22px;
+}
+
+.rail-add {
+	background: $mapped-colors-surface-selected;
+	color: $mapped-colors-text-action;
+}
+
+.rail-item {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 12px;
+	color: $mapped-colors-text-label;
+}
+
+.rail-icon-wrap {
+	width: 38px;
+	height: 38px;
+	border-radius: 50%;
+	display: grid;
+	place-items: center;
+	background: transparent;
+}
+
+.rail-item-active {
+	color: $mapped-colors-text-action;
+}
+
+.rail-item-active .rail-icon-wrap {
+	background: $mapped-colors-surface-selected
+}
+
+.rail-label {
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.panel {
+	flex: 1;
+	margin: $responsive-spacing-lg $responsive-spacing-lg $responsive-spacing-lg 0;
+	padding: $responsive-spacing-md;
+	background: $mapped-colors-surface-content;
+	border-radius: $alias-border-radius-md;
+	overflow: hidden;
+}
+
+.panel > * {
+	height: 100%;
+}
+

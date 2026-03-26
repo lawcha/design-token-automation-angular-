@@ -1,0 +1,69 @@
+@import '../../../styles/generated/variables';
+
+.articles-page {
+	height: 100%;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	padding: $mapped-colors-surface-page;
+}
+
+.page-header {
+	display: flex;
+	align-items: start;
+	justify-content: flex-start;
+	flex-direction: column;
+	gap: $responsive-spacing-md;
+}
+
+.page-title {
+	margin: 0;
+	font-size: 16pt; // TODO
+	font-weight: 900; // TODO
+	color: $mapped-colors-text-headings;
+}
+
+.filters {
+	display: flex;
+	gap: $responsive-spacing-sm;
+	flex-wrap: wrap;
+}
+
+.pill {
+	border-radius: $alias-border-radius-round;
+	border: $alias-border-width-sm solid $mapped-colors-border-primary;
+	background: #fff;
+	color: $mapped-colors-text-off-action;
+	padding: 10px 14px;
+	font-size: 14px;
+	font-weight: 500;
+	cursor: pointer;
+	line-height: 1;
+	display: inline-flex;
+	align-items: center;
+	gap: $responsive-spacing-md;
+}
+
+.pill.selected {
+	border-color: transparent;
+	background: $mapped-colors-surface-selected;
+	color: $mapped-colors-text-action;
+}
+
+.check {
+	width: 20px;
+	display: inline-grid;
+	place-items: center;
+}
+
+.check i {
+	font-size: 14px;
+}
+
+.cards-grid {
+	margin-top: $responsive-spacing-lg;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: $responsive-spacing-lg;
+}
+

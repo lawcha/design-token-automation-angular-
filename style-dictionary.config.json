@@ -1,0 +1,32 @@
+{
+	"source": [
+		"tokens/*.json"
+	],
+	"platforms": {
+		"scss": {
+			"buildPath": "src/styles/generated/",
+			"transforms": ["size/pxToRem"],
+			"transformGroup": "scss",
+			"files": [
+				{
+					"destination": "variables.scss",
+					"format": "scss/variables"
+				}
+			]
+		},
+		"ts": {
+			"transformGroup": "js",
+			"buildPath": "src/",
+			"files": [
+				{
+					"destination": "tokens.js",
+					"format": "javascript/es6"
+				},
+				{
+					"destination": "tokens.d.ts",
+					"format": "typescript/es6-declarations"
+				}
+			]
+		}
+	}
+}

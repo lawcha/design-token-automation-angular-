@@ -1,0 +1,18 @@
+<section class="similar">
+  <div class="similar-header">
+    <div class="similar-title">Ähnliche Artikel</div>
+    <a class="all-link" href="#" (click)="$event.preventDefault()">
+      Alle anzeigen &gt;
+    </a>
+  </div>
+
+  <div class="similar-grid">
+    <app-article-card
+      *ngFor="let a of similar"
+      [article]="a"
+      [variant]="'compact'"
+      [showBadge]="true"
+    ></app-article-card>
+  </div>
+</section>
+

@@ -1,0 +1,23 @@
+/* Global styles + generated design tokens */
+@import './styles/generated/variables';
+@import '@fortawesome/fontawesome-free/css/all.css';
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: $mapped-colors-surface-page;
+  color: $mapped-colors-text-body;
+  font-family: 'Arial';
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+

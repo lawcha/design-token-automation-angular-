@@ -1,0 +1,44 @@
+<div class="articles-page">
+    <div class="page-header">
+        <h1 class="page-title">Articles</h1>
+
+        <div class="filters" role="toolbar" aria-label="Filters">
+            <button
+                    type="button"
+                    class="pill pill-primary"
+                    [class.selected]="selectedFilter === 'new'"
+                    (click)="setFilter('new')"
+            >
+                New
+            </button>
+
+            <button
+                    type="button"
+                    class="pill"
+                    [class.selected]="selectedFilter === 'close'"
+                    (click)="setFilter('close')"
+            >
+                Less than 5km
+            </button>
+
+            <button
+                    type="button"
+                    class="pill"
+                    [class.selected]="selectedFilter === 'lt5'"
+                    (click)="setFilter('lt5')"
+            >
+                Less than 5CHF
+            </button>
+        </div>
+    </div>
+
+    <div class="cards-grid">
+        <app-article-card
+                *ngFor="let a of articles"
+                [article]="a"
+                [variant]="'grid'"
+                [showBadge]="true"
+        ></app-article-card>
+    </div>
+</div>
+

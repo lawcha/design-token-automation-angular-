@@ -1,0 +1,53 @@
+<div class="detail-page">
+  <div class="detail-top">
+    <button class="back-btn" type="button" routerLink="/">
+      <span class="back-icon" aria-hidden="true">
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+      </span>
+    </button>
+  </div>
+
+  <ng-container *ngIf="article as a">
+    <div class="detail-layout">
+      <div class="detail-left">
+        <div class="detail-image" [ngStyle]="{ backgroundImage: a.imageBg }"></div>
+
+        <div class="seller-block">
+          <div class="seller-label">Verkäufer</div>
+
+          <div class="seller-card">
+            <div class="seller-avatar" aria-hidden="true">
+              <i class="fa-solid fa-user-gear" aria-hidden="true"></i>
+            </div>
+            <div class="seller-info">
+              <div class="seller-name">{{ a.seller.name }}</div>
+              <div class="seller-review">{{ a.seller.reviewText }}</div>
+              <button class="contact-btn" type="button">
+                {{ a.seller.contactLabel }}
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-right">
+        <h1 class="detail-title">{{ a.title }}</h1>
+        <div class="detail-time">{{ a.timestampLabel }}</div>
+
+        <div class="detail-meta">{{ a.purchaseDateLabel }}</div>
+        <p class="detail-description">{{ a.description }}</p>
+
+        <button class="primary-btn" type="button">
+          {{ a.ctaLabel }}
+        </button>
+      </div>
+    </div>
+
+    <app-similar-articles [articles]="articles" [currentId]="a.id"></app-similar-articles>
+  </ng-container>
+
+  <div class="detail-not-found" *ngIf="!article">
+    Article not found.
+  </div>
+</div>
+

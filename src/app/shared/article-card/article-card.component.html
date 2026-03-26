@@ -1,0 +1,16 @@
+<a class="card" [class.compact]="variant === 'compact'" [routerLink]="['/article', article.id]">
+  <div class="card-media" [ngStyle]="{ backgroundImage: article.imageBg }">
+    <div class="card-badge" *ngIf="showBadge && article.badgeLabel">
+      {{ article.badgeLabel }}
+    </div>
+    <div class="card-fav" aria-hidden="true">
+      <i class="fa-regular fa-star" aria-hidden="true"></i>
+    </div>
+  </div>
+
+  <div class="card-body">
+    <div class="card-title">{{ article.title }}</div>
+    <div class="card-sub">{{ article.updatedLabel }}</div>
+  </div>
+</a>
+
